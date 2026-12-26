@@ -1,0 +1,1 @@
+import{yt as e}from"./index-BCgBnjdO.js";var t=e({type:`function`});export{t};
