@@ -1,0 +1,1 @@
+import{yt as e}from"./index-B4wWzj4R.js";var t=e({type:`function`});export{t};
