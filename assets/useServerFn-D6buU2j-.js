@@ -1,0 +1,1 @@
+import{a as e,n as t}from"./jsx-runtime-C27Mmbu5.js";import{Et as n,Ot as r}from"./index-B4gkn0s6.js";var i=e(t(),1);function a(e){let t=n();return i.useCallback(async(...n)=>{try{let t=await e(...n);if(r(t))throw t;return t}catch(e){if(r(e))return e.options._fromLocation=t.stores.location.get(),t.navigate(t.resolveRedirect(e).options);throw e}},[t,e])}export{a as t};
