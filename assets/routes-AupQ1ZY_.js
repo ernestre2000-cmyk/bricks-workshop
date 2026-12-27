@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C27Mmbu5.js";import{xt as t}from"./index-BaP2UADY.js";var n=e(),r=()=>(0,n.jsx)(t,{to:`/admin`,replace:!0});export{r as component};

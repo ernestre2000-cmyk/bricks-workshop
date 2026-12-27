@@ -1,0 +1,1 @@
+import{yt as e}from"./index-BaP2UADY.js";var t=e({type:`function`});export{t};
