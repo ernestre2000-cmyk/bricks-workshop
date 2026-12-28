@@ -1,0 +1,1 @@
+import{Ct as e}from"./index-CpMTorsk.js";var t=e({type:`function`});export{t};
