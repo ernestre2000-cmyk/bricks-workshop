@@ -1,0 +1,1 @@
+import{Ct as e}from"./index-BI0JIPl6.js";var t=e({type:`function`});export{t};
