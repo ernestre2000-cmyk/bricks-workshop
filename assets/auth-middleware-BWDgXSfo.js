@@ -1,0 +1,1 @@
+import{Ct as e}from"./index-D91dowjC.js";var t=e({type:`function`});export{t};
