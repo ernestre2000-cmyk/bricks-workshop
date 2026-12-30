@@ -1,0 +1,1 @@
+import{mn as e}from"./index-Dyiutqof.js";var t=e({type:`function`});export{t};
