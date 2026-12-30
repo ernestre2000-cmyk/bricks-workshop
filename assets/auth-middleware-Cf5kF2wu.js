@@ -1,0 +1,1 @@
+import{vn as e}from"./index-BTUnx0xf.js";var t=e({type:`function`});export{t};

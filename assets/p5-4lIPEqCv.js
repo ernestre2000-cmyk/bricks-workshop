@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C27Mmbu5.js";import{t}from"./ProductsView-D5F5uZFu.js";var n=e(),r=()=>(0,n.jsx)(t,{page:`p5`,title:`P5 - Bricks`});export{r as component};
