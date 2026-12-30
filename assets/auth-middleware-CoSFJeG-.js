@@ -1,0 +1,1 @@
+import{gn as e}from"./index-DzC_9NtC.js";var t=e({type:`function`});export{t};
