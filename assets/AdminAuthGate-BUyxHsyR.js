@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-C27Mmbu5.js";import{T as t}from"./index-B0DOmMZZ.js";var n=e();function r({children:e}){let{session:r,signOut:i}=t();return r?(0,n.jsx)(n.Fragment,{children:e({session:{username:r.user.email??r.user.id,role:`administrator`},signOut:i})}):null}export{r as t};
