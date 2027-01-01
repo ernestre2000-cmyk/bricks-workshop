@@ -1,0 +1,1 @@
+import{yn as e}from"./index-C-jcunE7.js";var t=e({type:`function`});export{t};
